@@ -1,18 +1,18 @@
-# 🛒 E-Commerce Shopping Website
+# E-Commerce Shopping Website – Shopease
 
 A modern and responsive E-Commerce web application developed using **React.js and Vite**. The application provides an online shopping experience where users can explore products, view product details, add items to their shopping cart and manage their selected products.
 
 ---
 
-## 📌 1. Project Overview
+## 1. Project Overview
 
-The E-Commerce Shopping Website is a frontend web application designed to simulate an online shopping platform.
+Shopease is a frontend web application designed to simulate an online shopping platform.
 
 Users can browse available products, explore product information, add products to their cart, update quantities and remove unwanted items.
 
 The project demonstrates the development of a modern web application using React components, JavaScript and CSS.
 
-## ✨ 2. Features
+## 2. Features
 
 The following features are planned for this project. Confirm each feature against the actual implementation before marking it as completed.
 
@@ -23,7 +23,7 @@ The following features are planned for this project. Confirm each feature agains
 - **Quantity Management:** Increase or decrease product quantities.
 - **Responsive Design:** Provide a user-friendly interface across different screen sizes.
 
-## 🛠️ 3. Technology Stack
+## 3. Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -37,12 +37,12 @@ The following features are planned for this project. Confirm each feature agains
 | Git | Version control |
 | GitHub | Source code hosting |
 
-## 📂 4. Project Folder Structure
+## 4. Project Folder Structure
 
 The following is a sample folder structure for a React + Vite project:
 
 ```text
-ecommerce-app/
+shopease/
 │
 ├── public/
 │   └── images/
@@ -72,7 +72,7 @@ ecommerce-app/
 
 *Note: The folder structure is illustrative. Update it to match your actual project.*
 
-## ⚙️ 5. Installation and Setup
+## 5. Installation and Setup
 
 Follow these steps to run the project on your local machine.
 
@@ -93,7 +93,7 @@ git clone <repository-url>
 ### Step 2: Navigate to the Project Directory
 
 ```bash
-cd ecommerce-app
+cd shopease
 ```
 
 ### Step 3: Install Dependencies
@@ -102,7 +102,7 @@ cd ecommerce-app
 npm install
 ```
 
-## ▶️ 6. How to Run the Application
+## 6. How to Run the Application
 
 Execute the following command to start the Vite development server:
 
@@ -118,7 +118,7 @@ http://localhost:5173
 
 The application will be accessible through your local development server.
 
-## 📸 7. Screenshots
+## 7. Screenshots
 
 Add screenshots of your actual application to showcase its interface and functionality.
 
@@ -136,7 +136,7 @@ Add screenshots of your actual application to showcase its interface and functio
 
 *Replace the sample image paths with your actual screenshot locations.*
 
-## 🚀 8. Future Enhancements
+## 8. Future Enhancements
 
 The following features can be introduced in future versions:
 
@@ -147,24 +147,24 @@ The following features can be introduced in future versions:
 - Wishlist Management
 - Order History
 
-## 👩‍💻 9. Author
+## 9. Author
 
-**Developer Name:** Your Name
+**Developer Name:** Subashini
 
 **Role:** React.js Developer
 
-**GitHub Profile:** <Your GitHub Profile URL>
+**GitHub Profile:** <https://github.com/suba-shini7/>
 
-## 🔗 10. GitHub Repository
+## 10. GitHub Repository
 
-**Repository Link:** <Your GitHub Repository URL>
+**Repository Link:** <https://github.com/suba-shini7/Shopease>
 
 ---
 
-## 📄 License
+## License
 
 This project is developed for educational and portfolio purposes.
 
 ---
 
-⭐ If you find this project useful, consider giving the repository a star!
+If you find this project useful, consider giving the repository a star!
